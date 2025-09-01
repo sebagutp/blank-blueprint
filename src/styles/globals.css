@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans:
+    var(--font-lttrecoleta), ui-sans-serif, system-ui, sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+
+  --color-primary-red: #ef0f44;
+  --color-primary-purple: #291d33;
+  --color-primary-salmon: #fc8ca4;
+  --color-primary-gray: #88818c;
+  --color-primary-offwhite: #efe8eb;
+  --color-primary-offwhite2: #faf8fa;
+  --color-secondary-picton: #0eb4f0;
+  --color-secondary-purple: #ac9fbb;
+}
+
+@utility font-recoleta {
+  font-family:
+    var(--font-lttrecoleta), ui-sans-serif, system-ui, sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+@utility font-space {
+  font-family:
+    var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+@utility font-refinder {
+  font-family:
+    var(--font-refinder-local), ui-sans-serif, system-ui, sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+/* Typographic utilities */
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Phone input overrides to match existing input styling */
+.PhoneInput {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.PhoneInputInput {
+  flex: 1 1 auto;
+  border: 0 !important;
+  background: transparent !important;
+  padding: 0 !important;
+  color: var(--color-primary-purple);
+  font: inherit;
+  outline: none;
+}
+
+.PhoneInputCountry {
+  margin-right: 0.25rem;
+}
+
+/* Remove default inner focus rings (Safari/Chrome focus ring) */
+.PhoneInputInput:focus,
+.PhoneInputInput:focus-visible {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.PhoneInputCountry {
+  border: 0 !important;
+  background: transparent !important;
+  padding: 0 !important;
+}
+
+.PhoneInputCountry:focus,
+.PhoneInputCountry:focus-visible {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.PhoneInputCountrySelect:focus,
+.PhoneInputCountrySelect:focus-visible {
+  outline: none !important;
+  box-shadow: none !important;
+}

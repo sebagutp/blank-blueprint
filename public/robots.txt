@@ -1,0 +1,33 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://datawalt.cl/sitemap.xml
+
+# Optimización para crawling
+Crawl-delay: 1
+
+# Bloquear archivos innecesarios
+Disallow: /api/
+Disallow: /_next/static/
+Disallow: /*.json$
+
+# Permitir recursos importantes
+Allow: /images/
+Allow: /devices/
+Allow: /companies/
+Allow: /fonts/
+Allow: /*.css$
+Allow: /*.js$
+
+# Bloquear páginas específicas si existen
+Disallow: /admin/
+Disallow: /test/
+Disallow: /private/
+
+# Permitir parámetros específicos pero bloquear otros
+Disallow: /*?sid=*
+Disallow: /*?sessionid=*
+Disallow: /*?utm_*=*
+Allow: /*?page=*
+Allow: /*?search=* 
