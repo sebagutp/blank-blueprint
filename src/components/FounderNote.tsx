@@ -96,7 +96,7 @@ export function FounderNote() {
 
           {/* Foto del founder */}
           <div className="order-1 lg:order-2">
-            <div className="relative mx-auto h-64 w-64 overflow-hidden rounded-full border-4 border-white bg-[var(--color-primary-offwhite2)] shadow-lg sm:h-80 sm:w-80">
+            <div className="relative mx-auto h-64 w-64 overflow-hidden rounded-full border-4 border-white bg-[var(--color-primary-offwhite2)] sm:h-80 sm:w-80">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/companies/portraits/mailo.jpg"

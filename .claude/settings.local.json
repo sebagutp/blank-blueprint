@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run lint)",
+      "Bash(npm run typecheck:*)",
+      "Read(/C:\\Users\\SebastiánGutiérrez\\dtw-new-site\\src\\pages\\productos/**)",
+      "Bash(npm run dev:*)",
+      "WebFetch(domain:localhost)",
+      "Bash(curl:*)",
+      "Read(/C:\\Users\\SebastiánGutiérrez\\dtw-new-site\\src\\pages\\productos/**)",
+      "Read(/C:\\Users\\SebastiánGutiérrez\\dtw-new-site\\src\\pages\\productos/**)",
+      "Read(/C:\\Users\\SebastiánGutiérrez\\dtw-new-site\\src\\pages\\productos/**)",
+      "Read(/C:\\Users\\SebastiánGutiérrez\\dtw-new-site\\src\\pages\\productos/**)",
+      "Read(/C:\\Users\\SebastiánGutiérrez\\dtw-new-site\\src\\pages\\productos/**)",
+      "Read(/C:\\Users\\SebastiánGutiérrez\\dtw-new-site\\src\\pages\\productos/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

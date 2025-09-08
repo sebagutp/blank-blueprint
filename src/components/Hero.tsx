@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { SocialProofSection } from "./SocialProof";
-import { IconClock } from "@tabler/icons-react";
+import { IconCalendar } from "@tabler/icons-react";
 
 export function HeroSection() {
   return (
@@ -53,14 +53,14 @@ export function HeroSection() {
                 width={1920}
                 height={1080}
                 priority
-                className="pointer-events-none relative z-10 mx-auto w-full object-contain drop-shadow-2xl"
+                className="pointer-events-none relative z-10 mx-auto w-full object-contain"
               />
               <Image
                 src="/devices/iphonefilled2.webp"
                 alt="Aplicación móvil Datawalt con dashboards responsivos para Business Intelligence en iPhone"
                 width={1080}
                 height={2340}
-                className="pointer-events-none absolute -right-2 bottom-0 z-20 w-[60px] object-contain drop-shadow-xl"
+                className="pointer-events-none absolute -right-2 bottom-0 z-20 w-[60px] object-contain"
               />
             </div>
 
@@ -111,10 +111,10 @@ export function HeroSection() {
                   });
                 }
               }}
-              className="flex w-full cursor-pointer items-center justify-center border-2 border-[var(--color-primary-purple)] bg-[var(--color-primary-red)] px-5 py-3.5 text-[16px] font-semibold text-white shadow-[4px_4px_0_0_var(--color-primary-purple)] transition-all duration-200 ease-out hover:-translate-x-[3px] hover:-translate-y-[3px] hover:scale-[1.02] hover:shadow-[7px_7px_0_0_var(--color-primary-purple)] active:translate-x-[1px] active:translate-y-[1px] active:scale-[0.98] active:shadow-[3px_3px_0_0_var(--color-primary-purple)]"
+              className="flex w-full cursor-pointer items-center justify-center gap-3 border-2 border-[var(--color-primary-purple)] bg-[var(--color-primary-red)] text-white font-bold text-lg py-4 px-6 shadow-[4px_4px_0_0_var(--color-primary-purple)] transition-all duration-200 ease-out hover:-translate-x-[3px] hover:-translate-y-[3px] hover:scale-[1.02] hover:shadow-[7px_7px_0_0_var(--color-primary-purple)] active:translate-x-[1px] active:translate-y-[1px] active:scale-[0.98] active:shadow-[3px_3px_0_0_var(--color-primary-purple)]"
             >
-              <IconClock size={22} className="mr-2.5" />
-              Ahorra 14 horas semanales
+              <IconCalendar size={24} />
+              Agendar demo personalizada
             </button>
 
             {/* Objections Handling */}
@@ -183,10 +183,10 @@ export function HeroSection() {
                     });
                   }
                 }}
-                className="flex w-auto cursor-pointer items-center justify-center border-2 border-[var(--color-primary-purple)] bg-[var(--color-primary-red)] px-8 py-4 text-[17px] font-semibold text-white shadow-[4px_4px_0_0_var(--color-primary-purple)] transition-all duration-200 ease-out hover:-translate-x-[3px] hover:-translate-y-[3px] hover:scale-[1.02] hover:shadow-[7px_7px_0_0_var(--color-primary-purple)] active:translate-x-[1px] active:translate-y-[1px] active:scale-[0.98] active:shadow-[3px_3px_0_0_var(--color-primary-purple)]"
+                className="flex w-auto cursor-pointer items-center justify-center gap-3 border-2 border-[var(--color-primary-purple)] bg-[var(--color-primary-red)] text-white font-bold text-lg py-4 px-6 shadow-[4px_4px_0_0_var(--color-primary-purple)] transition-all duration-200 ease-out hover:-translate-x-[3px] hover:-translate-y-[3px] hover:scale-[1.02] hover:shadow-[7px_7px_0_0_var(--color-primary-purple)] active:translate-x-[1px] active:translate-y-[1px] active:scale-[0.98] active:shadow-[3px_3px_0_0_var(--color-primary-purple)]"
               >
-                <IconClock size={25} className="mr-2.5" />
-                Ahorra 14 horas semanales
+                <IconCalendar size={24} />
+                Agendar demo personalizada
               </button>
 
               <div className="mt-3.5 text-left">
@@ -205,14 +205,14 @@ export function HeroSection() {
                 width={1920}
                 height={1080}
                 priority
-                className="pointer-events-none relative z-10 mx-auto w-[94%] max-w-full object-contain drop-shadow-2xl md:w-[92%] md:max-w-xl"
+                className="pointer-events-none relative z-10 mx-auto w-[94%] max-w-full object-contain md:w-[92%] md:max-w-xl"
               />
               <Image
                 src="/devices/iphonefilled2.webp"
                 alt="Aplicación móvil Datawalt con dashboards responsivos para Business Intelligence en iPhone"
                 width={1080}
                 height={2340}
-                className="pointer-events-none absolute -right-4 bottom-0 z-20 w-24 object-contain drop-shadow-xl md:-right-6 md:-bottom-2 md:w-28 lg:w-32"
+                className="pointer-events-none absolute -right-4 bottom-0 z-20 w-24 object-contain md:-right-6 md:-bottom-2 md:w-28 lg:w-32"
               />
             </div>
 

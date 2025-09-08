@@ -19,26 +19,30 @@
 
 ---
 
-## 🎯 Beneficios inmediatos
+## 🎯 Qué hacemos y Beneficios 
 
-- Dashboards listos y accionables para cada área  
+Somos una plataforma Saas sin fricción que se contacta a tu ERP y fuentes de datos empresarial, teniendo la capacidad de generar reportes, planificación de tus operaciones y la posibilidad de hablar con tus datos en lenguaje natural.
+
+- Dashboards listos y accionables para cada área  (comercial, finanzas, tesorería, inventario, entre otras).
 - Predicciones y recomendaciones automáticas  
 - Reducción de costos operativos y analíticos  
 - Implementación en solo 7 días  
 - Instancia dedicada con branding propio (`tumarca.datawalt.cl`)  
+- Especialistas en retail, manufactura, ecommerce, farmaceuticas, proveedores mineria. 
+
 
 ---
 
-# 📊 Datawalt App  
+# 📊 Business Inteligent - BI 
 ## Tu torre de control empresarial
 
 La base del ecosistema. Una plataforma web dedicada que centraliza, visualiza y automatiza tus datos operativos.
 
 ### Funcionalidades clave:
 
-- Dashboards listos para ventas, finanzas, abastecimiento y operaciones  
-- Reportes automatizados con envío programado  
-- Integración directa con ERP, CRM y hojas de cálculo  
+- Dashboards listos para finanzas, comercial, tesorería, inventario, entre otros.  
+- Reportes automatizados.  
+- Integración directa con ERP SAP B One, Odoo, Softland.  
 - Filtros dinámicos, exportación de datos y alertas personalizadas  
 - Acceso multiusuario con permisos por rol  
 

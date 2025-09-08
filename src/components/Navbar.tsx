@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
-import { IconBrandWhatsapp } from "@tabler/icons-react";
+import { IconBrandWhatsapp, IconCalendar } from "@tabler/icons-react";
 
 export function Navbar() {
   // Función para manejar el tracking de WhatsApp
@@ -10,6 +10,19 @@ export function Navbar() {
       try {
         // eslint-disable-next-line @typescript-eslint/no-explicit-any, @typescript-eslint/no-unsafe-member-access, @typescript-eslint/no-unsafe-call
         (window as any).dataLayer?.push({ event: "inicio_whatsapp" });
+      } catch (error) {
+        // Silently handle any GTM errors
+        console.log("GTM tracking error:", error);
+      }
+    }
+  };
+
+  // Función para manejar el tracking del demo
+  const handleDemoClick = () => {
+    if (typeof window !== "undefined") {
+      try {
+        // eslint-disable-next-line @typescript-eslint/no-explicit-any, @typescript-eslint/no-unsafe-member-access, @typescript-eslint/no-unsafe-call
+        (window as any).dataLayer?.push({ event: "navbar_demo" });
       } catch (error) {
         // Silently handle any GTM errors
         console.log("GTM tracking error:", error);
@@ -52,31 +65,39 @@ export function Navbar() {
               </button>
               <div className="invisible absolute right-0 mt-2 w-64 rounded-lg border border-gray-200 bg-[var(--color-primary-offwhite)] p-2 opacity-0 shadow-lg transition group-hover:visible group-hover:opacity-100">
                 <Link
-                  href="#warp"
-                  className="block rounded-md px-3 py-2 text-sm text-[var(--color-primary-purple)] hover:bg-[var(--color-primary-offwhite)]"
+                  href="/productos/BI"
+                  className="block rounded-md px-3 py-2 text-sm text-[var(--color-primary-purple)] hover:bg-[var(--color-primary-offwhite)] font-semibold"
                 >
-                  Warp
+                  Datawalt BI
                 </Link>
                 <Link
-                  href="#inteligencia-de-negocios"
-                  className="block rounded-md px-3 py-2 text-sm text-[var(--color-primary-purple)] hover:bg-[var(--color-primary-offwhite)]"
-                >
-                  Business Intelligence
-                </Link>
-                <Link
-                  href="#agentes"
-                  className="block rounded-md px-3 py-2 text-sm text-[var(--color-primary-purple)] hover:bg-[var(--color-primary-offwhite)]"
+                  href="/productos/heuristics"
+                  className="block rounded-md px-3 py-2 text-sm text-[var(--color-primary-purple)] hover:bg-[var(--color-primary-offwhite)] font-semibold"
                 >
                   Heuristics
                 </Link>
                 <Link
-                  href="#heuristics"
-                  className="block rounded-md px-3 py-2 text-sm text-[var(--color-primary-purple)] hover:bg-[var(--color-primary-offwhite)]"
+                  href="#agentes"
+                  className="block rounded-md px-3 py-2 text-sm text-[var(--color-primary-purple)] hover:bg-[var(--color-primary-offwhite)] font-semibold"
                 >
                   Agents
                 </Link>
               </div>
             </div>
+            <Link
+              href="/contacto"
+              className="text-[var(--color-primary-purple)] hover:opacity-90"
+            >
+              Contacto
+            </Link>
+            <Link
+              href="/demo"
+              onClick={handleDemoClick}
+              className="flex cursor-pointer items-center border-2 border-[var(--color-primary-purple)] bg-white px-4 py-2 text-[var(--color-primary-purple)] shadow-[4px_4px_0_0_var(--color-primary-purple)] transition-all duration-200 ease-out hover:-translate-x-[3px] hover:-translate-y-[3px] hover:scale-[1.02] hover:shadow-[7px_7px_0_0_var(--color-primary-purple)] active:translate-x-[1px] active:translate-y-[1px] active:scale-[0.98] active:shadow-[3px_3px_0_0_var(--color-primary-purple)]"
+            >
+              <IconCalendar size={24} className="mr-2 h-6 w-6" />
+              Agendar Demo
+            </Link>
             <Link
               href="https://wa.me/56990784008"
               target="_blank"
@@ -153,6 +174,20 @@ export function Navbar() {
               {isMobileSolutionsOpen && (
                 <div id="mobile-solutions" className="space-y-1 pl-3">
                   <Link
+                    href="/productos/BI"
+                    className="block rounded-md px-3 py-2 text-sm text-[var(--color-primary-purple)] hover:bg-[var(--color-primary-offwhite)] font-semibold"
+                    onClick={() => setIsMobileMenuOpen(false)}
+                  >
+                    Datawalt BI
+                  </Link>
+                  <Link
+                    href="/productos/heuristics"
+                    className="block rounded-md px-3 py-2 text-sm text-[var(--color-primary-purple)] hover:bg-[var(--color-primary-offwhite)] font-semibold"
+                    onClick={() => setIsMobileMenuOpen(false)}
+                  >
+                    Heuristics
+                  </Link>
+                  <Link
                     href="#warp"
                     className="block rounded-md px-3 py-2 text-sm text-[var(--color-primary-purple)] hover:bg-[var(--color-primary-offwhite)]"
                     onClick={() => setIsMobileMenuOpen(false)}
@@ -160,21 +195,7 @@ export function Navbar() {
                     Warp
                   </Link>
                   <Link
-                    href="#inteligencia-de-negocios"
-                    className="block rounded-md px-3 py-2 text-sm text-[var(--color-primary-purple)] hover:bg-[var(--color-primary-offwhite)]"
-                    onClick={() => setIsMobileMenuOpen(false)}
-                  >
-                    Business Intelligence
-                  </Link>
-                  <Link
                     href="#agentes"
-                    className="block rounded-md px-3 py-2 text-sm text-[var(--color-primary-purple)] hover:bg-[var(--color-primary-offwhite)]"
-                    onClick={() => setIsMobileMenuOpen(false)}
-                  >
-                    Heuristics
-                  </Link>
-                  <Link
-                    href="#heuristics"
                     className="block rounded-md px-3 py-2 text-sm text-[var(--color-primary-purple)] hover:bg-[var(--color-primary-offwhite)]"
                     onClick={() => setIsMobileMenuOpen(false)}
                   >
@@ -182,13 +203,37 @@ export function Navbar() {
                   </Link>
                 </div>
               )}
-              <button
-                className="flex w-full cursor-pointer items-center justify-center rounded-[10em] border-2 border-[var(--color-primary-purple)] bg-[var(--color-primary-red)] px-4 py-2 text-white shadow-[0_0_0_0_var(--color-primary-purple)] transition-all duration-150 ease-in-out hover:translate-x-[1px] hover:translate-y-[-2px] hover:shadow-[-1px_3px_0_0_var(--color-primary-purple)] active:translate-x-[-1px] active:translate-y-[2px] active:shadow-[0_0_0_0_var(--color-primary-purple)]"
+              <Link
+                href="/contacto"
+                className="block rounded-md px-3 py-2 text-[var(--color-primary-purple)] hover:bg-[var(--color-primary-offwhite)]"
                 onClick={() => setIsMobileMenuOpen(false)}
+              >
+                Contacto
+              </Link>
+              <Link
+                href="/demo"
+                onClick={() => {
+                  handleDemoClick();
+                  setIsMobileMenuOpen(false);
+                }}
+                className="flex w-full cursor-pointer items-center justify-center rounded-[10em] border-2 border-[var(--color-primary-purple)] bg-white px-4 py-2 text-[var(--color-primary-purple)] shadow-[0_0_0_0_var(--color-primary-purple)] transition-all duration-150 ease-in-out hover:translate-x-[1px] hover:translate-y-[-2px] hover:shadow-[-1px_3px_0_0_var(--color-primary-purple)] active:translate-x-[-1px] active:translate-y-[2px] active:shadow-[0_0_0_0_var(--color-primary-purple)]"
+              >
+                <IconCalendar size={24} className="mr-2 h-6 w-6" />
+                Agendar Demo
+              </Link>
+              <a
+                href="https://wa.me/56990784008"
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => {
+                  handleWhatsappClick();
+                  setIsMobileMenuOpen(false);
+                }}
+                className="flex w-full cursor-pointer items-center justify-center rounded-[10em] border-2 border-[var(--color-primary-purple)] bg-[var(--color-primary-red)] px-4 py-2 text-white shadow-[0_0_0_0_var(--color-primary-purple)] transition-all duration-150 ease-in-out hover:translate-x-[1px] hover:translate-y-[-2px] hover:shadow-[-1px_3px_0_0_var(--color-primary-purple)] active:translate-x-[-1px] active:translate-y-[2px] active:shadow-[0_0_0_0_var(--color-primary-purple)]"
               >
                 <IconBrandWhatsapp size={24} className="mr-2 h-6 w-6" />
                 Whatsapp
-              </button>
+              </a>
             </div>
           </div>
         )}

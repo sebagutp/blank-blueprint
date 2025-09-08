@@ -1,5 +1,6 @@
 import type { NextApiRequest, NextApiResponse } from "next";
 import { enviarCorreo } from "../../utils/sendEmail";
+import { generateThankYouToken } from "../../utils/thankYouTokens";
 
 const apiKeyBase64 = process.env.DATAWALT_STORE_PROSPECT_API_KEY_BASE64;
 const API_KEY = apiKeyBase64
@@ -80,10 +81,14 @@ export default async function handler(
       empresa: empresa,
     });
 
-    // Devolver éxito
+    // Generate access token for thank you page
+    const thankYouToken = generateThankYouToken();
+
+    // Devolver éxito con token
     return res.status(200).json({
       success: true,
       prospectData: storeData.data,
+      thankYouToken: thankYouToken,
     });
   } catch (error) {
     console.error("Error al procesar la solicitud:", error);

@@ -120,7 +120,7 @@ export function FAQSection() {
       <div className="mx-auto max-w-6xl">
         <div className="text-center mb-8 sm:mb-16">
           <h2 className="text-4xl font-bold text-[var(--color-primary-purple)]">
-            Preguntas frecuentes
+            ❓ Preguntas frecuentes
           </h2>
         </div>
 

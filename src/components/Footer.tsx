@@ -107,7 +107,7 @@ export function FooterSection() {
                 </Link>
               </li>
               <li>
-                <Link href="#" className="hover:text-white">
+                <Link href="/contacto" className="hover:text-white">
                   Contacto
                 </Link>
               </li>

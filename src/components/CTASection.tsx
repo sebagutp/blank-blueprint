@@ -23,10 +23,10 @@ export function CTASection() {
                 });
               }
             }}
-            className="flex cursor-pointer items-center justify-center border-2 border-[var(--color-primary-purple)] bg-white px-8 py-4 text-lg font-semibold text-[var(--color-primary-purple)] shadow-[4px_4px_0_0_var(--color-primary-purple)] transition-all duration-200 ease-out hover:-translate-x-[3px] hover:-translate-y-[3px] hover:scale-[1.02] hover:shadow-[7px_7px_0_0_var(--color-primary-purple)] active:translate-x-[1px] active:translate-y-[1px] active:scale-[0.98] active:shadow-[3px_3px_0_0_var(--color-primary-purple)]"
+            className="flex cursor-pointer items-center justify-center gap-3 border-2 border-[var(--color-primary-purple)] bg-white text-[var(--color-primary-purple)] font-bold text-lg py-4 px-6 shadow-[4px_4px_0_0_var(--color-primary-purple)] transition-all duration-200 ease-out hover:-translate-x-[3px] hover:-translate-y-[3px] hover:scale-[1.02] hover:shadow-[7px_7px_0_0_var(--color-primary-purple)] active:translate-x-[1px] active:translate-y-[1px] active:scale-[0.98] active:shadow-[3px_3px_0_0_var(--color-primary-purple)]"
           >
-            <IconPhone size={25} className="mr-2" />
-            Agendar demo sin costo
+            <IconPhone size={24} />
+            Agendar demo personalizada
           </button>
         </div>
       </div>
